@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/*
+ * カラー方針（白70% / ソフトブルー20% / 淡いオレンジ10%）
+ * - background / surface : 白ベースの背景（70%）
+ * - primary系（ブルー）   : ナビ・見出し装飾・リンク・主要ボタン（20%）
+ * - accent系（ピーチ）    : CTA・タグ・強調ポイントのみ（10%）
+ * - foreground系          : 黒ではなく濃いネイビー／グレーで柔らかさを残す
+ * ダークモードは今回は意図的に非対応（ブランドとして単一の明るいトーンに統一）
+ */
+:root {
+  --background: #ffffff;
+  --surface: #f4f8fb;
+  --surface-strong: #edf3f8;
+
+  --primary: #5b90be;
+  --primary-light: #dceaf4;
+  --primary-dark: #3d6c93;
+
+  --accent: #f0ad7a;
+  --accent-light: #fce8d6;
+  --accent-dark: #b56b36;
+
+  --foreground: #23303e;
+  --foreground-muted: #5c6b7a;
+
+  --border: #e1e8ef;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-strong: var(--surface-strong);
+
+  --color-primary: var(--primary);
+  --color-primary-light: var(--primary-light);
+  --color-primary-dark: var(--primary-dark);
+
+  --color-accent: var(--accent);
+  --color-accent-light: var(--accent-light);
+  --color-accent-dark: var(--accent-dark);
+
+  --color-foreground: var(--foreground);
+  --color-foreground-muted: var(--foreground-muted);
+
+  --color-border: var(--border);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+}
