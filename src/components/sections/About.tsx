@@ -7,7 +7,7 @@ export function About() {
       <Container>
         <SectionHeading eyebrow="About" title="看護師から、AI・Web開発へ" />
 
-        <div className="max-w-2xl space-y-6 text-base leading-relaxed text-foreground-muted">
+        <div className="space-y-6 text-base leading-relaxed text-foreground-muted">
           <p>活動名「Haru」。</p>
           <p>
             看護師として、病棟・訪問看護・介護施設・施設内訪問看護など、さまざまな現場で勤務してきました。
