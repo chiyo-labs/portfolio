@@ -10,5 +10,4 @@ export const contactServices: ContactService[] = [
   { name: "ココナラ", url: "#" },
 ];
 
-// TODO(要本人確認): 公開してよいGitHubプロフィール/リポジトリのURLに差し替える。
-export const githubUrl = "#";
+export const githubUrl = "https://github.com/chiyo-labs";

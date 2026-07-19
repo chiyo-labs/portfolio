@@ -12,6 +12,8 @@ const NAV_ITEMS = [
   // { href: "#contact", label: "CONTACT" },
 ];
 
+const GITHUB_URL = "https://github.com/chiyo-labs";
+
 export function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -33,6 +35,14 @@ export function Header() {
                 {item.label}
               </a>
             ))}
+            <a
+              href={GITHUB_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm font-medium text-foreground-muted transition-colors hover:text-primary-dark"
+            >
+              GitHub
+            </a>
           </nav>
 
           <button
@@ -77,6 +87,15 @@ export function Header() {
                   {item.label}
                 </a>
               ))}
+              <a
+                href={GITHUB_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => setIsOpen(false)}
+                className="rounded-lg px-2 py-3 text-sm font-medium text-foreground-muted hover:bg-surface hover:text-primary-dark"
+              >
+                GitHub
+              </a>
             </div>
           </Container>
         </nav>
